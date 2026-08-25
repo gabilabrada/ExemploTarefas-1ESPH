@@ -7,7 +7,7 @@ const Contador = () => {
 
   return (
     <>
-    <h1>Contagem inicial: {contador}</h1>
+    <h2>Contagem inicial: {contador}</h2>
     <button onClick={()=>setContador(contador+1)}>Aumentar</button>
     <button onClick={() => setContador(contador - 1)}>Diminuir</button>
     <button onClick={() => setContador(contador * 2)}>Multiplicar por 2</button>
