@@ -1,0 +1,19 @@
+:root {
+    --color1: rgb(173, 97, 245);
+    --color2: rgb(255, 255, 153);
+}
+
+.todo-container {
+    font-family: Arial;
+    color: var(--color1);
+}
+
+.todo-container button {
+    color: green;
+}
+
+.todo-input{
+    font-family: 'Arial';
+    background-color: var(--color2);
+}
+
