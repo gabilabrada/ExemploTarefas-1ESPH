@@ -1,6 +1,7 @@
-:root {
+/* :root {
     --color1: rgb(173, 97, 245);
     --color2: rgb(255, 255, 153);
+    --borda: rgb(103, 34, 167);
 }
 
 .todo-container {
@@ -9,11 +10,30 @@
 }
 
 .todo-container button {
-    color: green;
+    color: var(--color2);
+    font-weight: bold;
+    margin: 10px;
+    border-radius: 10px;
+    border: solid 2px var(--borda);
+    background-color: var(--color1);
+    padding: 3px 7px;
+    cursor: pointer;
+    transition: color 0.5s ease;
+}
+
+.todo-container button:hover {
+    color: var(--color1);
+    background-color: var(--color2);
 }
 
 .todo-input{
     font-family: 'Arial';
-    background-color: var(--color2);
+    border-radius: 10px;
+    border: solid 2px var(--borda);
+    padding: 3px 7px;
 }
 
+.todo-container ul {
+    color: black;
+}
+ */

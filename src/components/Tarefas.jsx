@@ -41,29 +41,29 @@ const Tarefas = () => {
     }
 
   return (
-  <div className="todo-container">
-    <h1>Minha Lista de Tarefas</h1>
-    <form onSubmit={AdicionarTarefa}>
+  <div className="max-w-md mx-auto mt-10 bg-amber-100 rounded-2xl shadow-lg shadow-amber-200 border border-amber-300">
+    <h1 className="text-2xl font-bold text-pink-300 mb-6 text-center">Minha Lista de Tarefas</h1>
+    <form onSubmit={AdicionarTarefa} className="flex gap-2 mb-6">
       <input 
       type="text" 
       value={campo} 
       onChange={(e)=>setCampo(e.target.value)}
       placeholder='Digite sua Tarefa'
-      className="todo-input"
+      className="ml-4 flex-1 px-4 py-2 border border-pink-300 rounded-2xl focus:outline-none text-black placeholder:text-gray-600"
       />
-      <button type="submit">Adicionar</button>
+      <button type="submit" className="mr-4 bg-pink-300 hover:bg-amber-200 text-amber-100 hover:text-pink-400 font-medium px-5 py-2 rounded-2xl transition-colors cursor-pointer ">Adicionar</button>
     </form>
       
-      <ul>
+      <ul className="space-y-3">
         {tarefas.map((tarefa)=>(
-          <li key={tarefa.id}>
+          <li key={tarefa.id} className="m-4 flex items-center justify-between p-3 bg-amber-50 border border-pink-300 rounded-2xl shadow-sm hover:bg-pink-100 transition-colors">
             <span>{tarefa.texto}</span>
-            <button onClick={()=>RemoverTarefa(tarefa.id)}>Excluir</button>
+            <button onClick={() => RemoverTarefa(tarefa.id)} className="bg-red-300 hover:bg-amber-200 text-amber-100 hover:text-red-400 font-medium px-5 py-2 rounded-2xl transition-colors cursor-pointer ">Excluir</button>
           </li>
         ))}
       </ul>
       {/*Compara se não tiver tarefas deixa a mensagem nenhuma tarefa salva*/}
-      {tarefas.length === 0 && <p>Nenhuma Tarefa Salva</p>}
+      {tarefas.length === 0 && <p className="text-center italic mt-4">Nenhuma Tarefa Salva</p>}
     </div>
   )
 }
